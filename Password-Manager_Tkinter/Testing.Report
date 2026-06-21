@@ -1,0 +1,35 @@
+Test Case
+Expected Result
+Actual Result
+Status
+Login with correct password
+Dashboard should open
+Dashboard opens successfully
+PASS
+Login with wrong password
+Access should be denied
+Error message shown
+PASS
+Add new password
+Record should be saved
+Record saved successfully
+PASS
+Generate password
+Strong password generated
+Works correctly
+PASS
+View dashboard records
+Saved records should appear
+Records displayed
+PASS
+Search password
+Matching results shown
+Search working properly
+PASS
+Delete password
+Record should be removed
+Record deleted successfully
+PASS
+Restart application
+Data should persist
+PASS

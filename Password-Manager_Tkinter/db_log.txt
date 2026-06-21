@@ -1,0 +1,1 @@
+[DB] Connected at: C:\Users\chiqb\OneDrive\Desktop\Password-Manager_Tkinter\passwords.db
